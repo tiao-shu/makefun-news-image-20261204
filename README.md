@@ -1,11 +1,18 @@
-# Sum up 4 December's world news in one image — make.fun entry
+# The World in One Day — 4 Dec 2026 · make.fun entry
 
-Run: `python3 main.py` (Python 3.13, standard library only, no network).
-Writes `/output/entry.png` — a 1024x1024 JPEG (337,712 bytes, under the 1 MiB limit),
-byte-identical on every run. Format is detected by magic bytes per the bounty spec.
+[![make.fun bounty](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/tiao-shu/makefun-news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/tiao-shu/makefun-news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
 
-The image is a newspaper front-page collage of verified 2026-12-04 headlines:
-Papua unrest (62 dead), Sarov nuclear centre blast (5 dead), the fake
-Macron-Burnham call transcript, Houthi strike / Gaza force in 60 days,
-AI chip scrutiny in Washington, plus a ticker on the billionaires record
-and falling oil prices.
+Entry for the make.fun bounty [Sum up 4 December's world news in one image](https://make.fun/bounty/news-image-20261204).
+
+Run: `python3 main.py` (Python 3, standard library only, no network).
+Writes `/output/entry.png` — a 1024x1024 JPEG (248,542 bytes, under the 1 MiB
+limit), byte-identical on every run. Format is detected by magic bytes per
+the bounty spec.
+
+The image is a one-page newspaper infographic packing 22 verified stories
+from Friday 4 December 2026: Kyiv's day of mourning (13 killed), Papua unrest
+(62 dead), Iran's Hormuz tanker-mine claim (labelled as a claim), the US
+payrolls shock (-6,000), India's surprise rate hike to 6.00%, the KOSPI
+sell-off, and more — with a stat bar, numbered cards and a source footer.
