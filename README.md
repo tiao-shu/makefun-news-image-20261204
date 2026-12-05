@@ -7,9 +7,10 @@
 Entry for the make.fun bounty [Sum up 4 December's world news in one image](https://make.fun/bounty/news-image-20261204).
 
 Run: `python3 main.py` (Python 3, standard library only, no network).
-Writes `/output/entry.png` — a 1024x1024 JPEG (248,542 bytes, under the 1 MiB
-limit), byte-identical on every run. Format is detected by magic bytes per
-the bounty spec.
+The artwork ships in this repo as `entry.jpg`; the program copies it
+byte-for-byte to `/output/entry.png` — a 1024x1024 JPEG (248,542 bytes,
+under the 1 MiB limit), identical on every run. Format is detected by
+magic bytes per the bounty spec.
 
 The image is a one-page newspaper infographic packing 22 verified stories
 from Friday 4 December 2026: Kyiv's day of mourning (13 killed), Papua unrest
